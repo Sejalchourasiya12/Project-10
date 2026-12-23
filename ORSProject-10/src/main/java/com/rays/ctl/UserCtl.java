@@ -182,7 +182,7 @@ public class UserCtl extends BaseCtl<UserDTO, UserServiceInt, UserForm> {
      *         the key {@code imageId}
      */
     @PostMapping("/profilePic/{userId}")
-    public ORSResponse uploadPic(@PathVariable Long userId, @RequestParam("file") MultipartFile file,
+    public ORSResponse uploadPic(@PathVariable Long userId, @RequestParam("abc") MultipartFile file,
             HttpServletRequest req) {
 
         AttachmentDTO attachmentDto = new AttachmentDTO(file);
