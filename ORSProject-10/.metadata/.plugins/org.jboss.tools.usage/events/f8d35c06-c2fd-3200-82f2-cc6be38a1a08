@@ -1,0 +1,11 @@
+#Thu Dec 10 12:31:09 IST 2026
+ct=jbt
+a=finishWizard
+c=0
+s=0
+d=1796886069160
+v=2.2.202
+vl=How many times the 'Finish' button pressed during the day
+cmp=usage
+cl=org.eclipse.jdt.internal.ui.javadocexport.JavadocWizard
+l=Wizard class name
